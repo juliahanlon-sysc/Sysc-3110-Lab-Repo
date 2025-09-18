@@ -11,7 +11,10 @@ public class AddressBook {
         buddies.remove(buddy);
     }
     public void addBuddy(BuddyInfo buddy) {
-        buddies.remove(buddy);
+        buddies.add(buddy);
+    }
+    public void printBuddy(BuddyInfo buddy) {
+        System.out.println("My name is " + buddy.getName());
     }
 
     public static void main(String[] args){
